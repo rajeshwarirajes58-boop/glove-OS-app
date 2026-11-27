@@ -1,0 +1,9 @@
+ID,Name,Age,Gender,Location,Stage,Status,Week,Adherence,FM Score,Grip kgf,Tremor Hz
+P-2026-001,"Rajan Krishnamurthy",58,Male,"Erode, Tamil Nadu",Brunnstrom III,Active,6,82%,34,14.3,3.2
+P-2026-002,"Meena Subramanian",64,Female,"Namakkal, Tamil Nadu",Brunnstrom II,Critical,3,24%,16,4.8,5.6
+P-2026-003,"Arjun Selvam",49,Male,"Coimbatore, Tamil Nadu",Brunnstrom IV,Active,8,91%,52,18.2,2.1
+P-2026-004,"Latha Gopalakrishnan",71,Female,"Salem, Tamil Nadu",Brunnstrom I,Critical,1,18%,14,2.4,7.2
+P-2026-005,"Velu Murugan",55,Male,"Tiruppur, Tamil Nadu",Brunnstrom III,Active,5,74%,36,11.8,3.8
+P-2026-006,"Anbu Chelladurai",62,Male,"Karur, Tamil Nadu",Brunnstrom II,Active,4,68%,28,8.6,6.8
+P-2026-007,"Saranya Devi",44,Female,"Dharmapuri, Tamil Nadu",Brunnstrom I,New,1,62%,12,3.2,4.4
+P-2026-008,"Murugesan Pillai",67,Male,"Krishnagiri, Tamil Nadu",Brunnstrom V,Active,10,88%,58,22.4,1.8
